@@ -5,10 +5,7 @@ import './types';
 
 
 function Dashboard() {
-    const { credentials, status } = useCredentials();
-
-  console.log("Credentials:", credentials);
-  console.log("status:", status);
+    const { credentials } = useCredentials();
 
   return (
     <div>
