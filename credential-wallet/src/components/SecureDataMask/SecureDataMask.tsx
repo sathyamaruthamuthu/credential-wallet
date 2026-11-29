@@ -41,7 +41,7 @@ function SecureDataMask({ data, label = 'Aadhaar number' }: SecureDataMaskProps)
                         {`Masked ${label}, ending ${data.slice(-4)}`}
                     </span>
                 </>
-            )}
+            )} {''}
             <button type="button" onClick={handleReveal} disabled={isRevealed}>
                 Tap to Reveal
             </button>

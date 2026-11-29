@@ -1,14 +1,15 @@
-import SecureDataMask from './components/SecureDataMask'
+
+import Dashboard from './components/Dashboard/Dashboard';
 import './App.css'
 
 function App() {
-  let data = "1234-1234-1234";
-
+  
+  
   return (
     <>
       <div className="App">
         <h1>Credential Wallet</h1>
-        <SecureDataMask data={data} />
+        <Dashboard />
       </div>
 
       
